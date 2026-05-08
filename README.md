@@ -30,6 +30,9 @@ Edits in this repo are immediately visible to Codex.
 - `ci-failure-investigator`
 - `test-gap-analyzer`
 - `security-diff-reviewer`
+- `api-contract-reviewer`
+- `migration-safety-reviewer`
+- `dependency-risk-reviewer`
 
 ## How To Use
 
@@ -40,6 +43,9 @@ Examples:
 - `Use the pr-preflight-fixer custom agent and apply accepted findings.`
 - `Run test-gap-analyzer on this branch diff.`
 - `Run security-diff-reviewer before PR creation.`
+- `Run api-contract-reviewer on this API change.`
+- `Run migration-safety-reviewer for pending migrations.`
+- `Run dependency-risk-reviewer for this dependency bump.`
 
 ## Collaboration
 
