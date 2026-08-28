@@ -33,6 +33,7 @@ Edits in this repo are immediately visible to Codex.
 - `api-contract-reviewer`
 - `migration-safety-reviewer`
 - `dependency-risk-reviewer`
+- `azure-deployment-architect` ⭐ NEW
 
 ## How To Use
 
